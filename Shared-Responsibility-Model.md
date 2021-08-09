@@ -24,10 +24,10 @@ Microsoft Azure, Google Cloud Platform, Amazon Web Services, so on are the popul
 When you are implementing a Software as a Service (SaaS) solution , you are responsible for [ configuring high availability ] . <br/>
 
 Instructions: Review the text inside [ ] . If it makes the statement correct, select “No change is needed”. If the statement is incorrect, select the answer choice that makes the statement correct. <br/>
-a. No change is needed. <br/>
-b. configuring the SaaS solution. <br/>
-c. installing the SaaS solution. <br/>
-d. defining scalability rules. <br/>
-_**Solutions**_ <br/>
+  a. No change is needed. <br/>
+  b. configuring the SaaS solution. <br/>
+  c. installing the SaaS solution. <br/>
+  d. defining scalability rules. <br/>
+_**Solution:**_ <br/>
 b. configuring the SaaS solution. <br/>
 Software as a service (SaaS) allows users to connect to and use cloud-based apps over the Internet. Common examples are email, calendaring, and office tools (such as Microsoft Office 365). <br/>
