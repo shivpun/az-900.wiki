@@ -1,0 +1,2 @@
+|Web Application Firewall (WAF)| provides centralized protection of your web applications from common exploits and vulnerabilities. You can deploy WAF on Azure Application Gateway or WAF on Azure Front Door Service.|
+|----|---|
